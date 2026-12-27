@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature-Paper-Writing-Skill 信息表（Responsible AI &amp; AI-and-Society v2.0）</title>
+<style>
+  :root { --bg:#f8f9fb; --card:#fff; --ink:#1f2937; --muted:#6b7280; --accent:#005f73; --border:#e5e7eb; --req:#b91c1c; --rai:#7c2d12; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif; background:var(--bg); color:var(--ink); margin:0; padding:24px; line-height:1.6; }
+  .wrap { max-width:920px; margin:0 auto; }
+  header { margin-bottom:20px; }
+  h1 { font-size:24px; margin:0 0 6px; color:var(--accent); }
+  .sub { color:var(--muted); font-size:14px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px; margin-bottom:16px; }
+  .card h2 { font-size:16px; margin:0 0 12px; display:flex; align-items:center; gap:8px; }
+  .tag { font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600; }
+  .tag-req { background:#fee2e2; color:var(--req); }
+  .tag-rai { background:#ffedd5; color:var(--rai); }
+  .tag-rec { background:#e0f2fe; color:#0369a1; }
+  label { display:block; font-weight:600; font-size:13.5px; margin:12px 0 4px; }
+  .hint { font-size:12px; color:var(--muted); margin-bottom:4px; }
+  input[type=text], select, textarea { width:100%; box-sizing:border-box; border:1px solid var(--border); border-radius:6px; padding:9px 11px; font-size:13.5px; font-family:inherit; background:#fff; }
+  textarea { min-height:76px; resize:vertical; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .checks { display:flex; flex-wrap:wrap; gap:12px; margin-top:6px; }
+  .checks label { font-weight:400; margin:0; display:flex; align-items:center; gap:5px; }
+  .bar { position:sticky; bottom:12px; background:#fff; border:1px solid var(--border); border-radius:10px; padding:12px 16px; display:flex; gap:10px; align-items:center; box-shadow:0 6px 20px rgba(0,0,0,.08); }
+  button { background:var(--accent); color:#fff; border:none; border-radius:6px; padding:9px 16px; font-size:13.5px; font-weight:600; cursor:pointer; }
+  button.sec { background:#f3f4f6; color:var(--ink); }
+  .status { margin-left:auto; font-size:12.5px; color:var(--muted); }
+  details summary { cursor:pointer; font-weight:600; color:var(--accent); }
+  @media (max-width: 700px) { .grid2 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Nature-Paper-Writing-Skill 信息表（v2.0）</h1>
+    <div class="sub">专为 <b>Nature 与 Nature 子刊 Responsible AI &amp; AI-and-Society</b>（AI 安全、公平/偏见/不平等、AI 与社会）研究设计 · 统一语料校准 · 离线可用 · 自动保存草稿 · 导出 JSON（<code>naturepaper-intake/v2</code>）交给 Agent 即可写作。</div>
+  </header>
+
+  <div class="card">
+    <h2>基本设置</h2>
+    <div class="grid2">
+      <div>
+        <label>目标 Nature 期刊（可选，不强制主刊/子刊硬切分）</label>
+        <select id="target_journal">
+          <option value="">自动 / 统一 Nature 风格（默认）</option>
+          <option value="Nature">Nature</option>
+          <option value="Nature Human Behaviour">Nature Human Behaviour</option>
+          <option value="Nature Machine Intelligence">Nature Machine Intelligence</option>
+          <option value="Nature Medicine">Nature Medicine</option>
+          <option value="Nature Communications">Nature Communications</option>
+          <option value="Nature Computational Science">Nature Computational Science</option>
+          <option value="npj Digital Medicine">npj Digital Medicine</option>
+          <option value="Communications Psychology">Communications Psychology</option>
+          <option value="Other Nature portfolio">其他 Nature 系列期刊</option>
+        </select>
+      </div>
+      <div>
+        <label>论文类型（R1–R7 Responsible AI 路由）</label>
+        <select id="paper_type">
+          <option value="auto">自动路由（由 Skill 判断）</option>
+          <option value="R1">R1 — AI Safety, Hallucination &amp; Technical Reliability（安全、幻觉与技术可靠性）</option>
+          <option value="R2">R2 — AI Inequality, Fairness, Bias &amp; Disparate Impact（不平等、公平性、偏见与差异化影响）</option>
+          <option value="R3">R3 — Persuasion, Misinformation, Polarization &amp; Epistemic Risk（说服、虚假信息、极化与认知风险）</option>
+          <option value="R4">R4 — Human-AI Interaction, Cognition, Trust &amp; Agency（人机交互、认知、信任与能动性）</option>
+          <option value="R5">R5 — AI Governance, Privacy, Alignment &amp; Policy Evaluation（治理、隐私、对齐与政策评估）</option>
+          <option value="R6">R6 — Clinical &amp; High-Stakes Societal AI Safety/Equity Audits（临床与高风险社会场景安全/公平审计）</option>
+          <option value="R7">R7 — Responsible AI Benchmarks, Audits &amp; Open Societal Resources（负责任 AI 基准、审计与开放资源）</option>
+        </select>
+      </div>
+    </div>
+    <div>
+      <label>需要撰写的部分</label>
+      <div class="checks" id="sections">
+        <label><input type="checkbox" value="Title" checked> Title</label>
+        <label><input type="checkbox" value="Abstract" checked> Abstract</label>
+        <label><input type="checkbox" value="Introduction" checked> Introduction</label>
+        <label><input type="checkbox" value="Results" checked> Results</label>
+        <label><input type="checkbox" value="Discussion" checked> Discussion</label>
+        <label><input type="checkbox" value="Methods" checked> Methods</label>
+        <label><input type="checkbox" value="Figures" checked> Figures</label>
+        <label><input type="checkbox" value="Cover Letter" checked> Cover Letter</label>
+        <label><input type="checkbox" value="Reporting Checklist"> Reporting Checklist</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>核心必填（5 项）<span class="tag tag-req">必填</span></h2>
+    <label>1. 一句话说清核心科学主张（Core scientific claim）*</label>
+    <div class="hint">例：Here we show that demographic disparities in clinical LLM triage persist after standard RLHF alignment, but are reduced by 62% under subgroup-calibrated abstention.</div>
+    <textarea id="one_line_claim"></textarea>
+
+    <label>2. 宏大社会或科学背景与利害关系（Broad problem &amp; societal stakes）*</label>
+    <div class="hint">非 ML 领域的 Nature 编辑一眼能看懂：这件事如何影响公众、患者、制度决策、信息生态或社会公平？</div>
+    <textarea id="broad_problem"></textarea>
+
+    <label>3. 具体科学/治理缺口与根因（Concrete gap &amp; root cause）*</label>
+    <div class="hint">现有模型、安全护栏或审计方法在什么具体条件下失效？底层机制或结构性根因是什么？</div>
+    <textarea id="concrete_gap"></textarea>
+
+    <label>4. 核心发现、审计设计或实验范式（Core discovery / audit / study design）*</label>
+    <div class="hint">写清实验设计（如随机对照试验 RCT、盲评审计、反事实探测、纵向追踪）、对比基线与控制变量。</div>
+    <textarea id="core_method"></textarea>
+
+    <label>5. 核心量化与统计结果（Headline quantitative &amp; statistical results）*</label>
+    <div class="hint">列出主要效应量、亚组差距、对比基线或人类对照，尽量附样本量 n、95% CI 与 P 值（缺的会留 [TODO]，绝不编造）。</div>
+    <textarea id="headline_results"></textarea>
+  </div>
+
+  <div class="card">
+    <h2>Responsible AI &amp; Nature 审稿核心项（强烈推荐）<span class="tag tag-rai">RAI 专设</span></h2>
+
+    <label>受影响群体、公平性/安全维度与评估指标（Affected groups / fairness &amp; safety dimensions）</label>
+    <div class="hint">写清涉及的人口/社会群体（如性别、种族、语言、收入、地区、临床亚组）、风险类型（幻觉、偏见、说服、隐私、过度依赖等）及具体度量方式。</div>
+    <textarea id="affected_groups_dimensions" placeholder="例：覆盖 4 个种族亚组与 2 个性别组（总 n=12,400 病例），评估假阴性率差距（FNR gap）、校准误差（ECE）与有害建议率..."></textarea>
+
+    <label>人类受试者、伦理审批（IRB）与预注册详情（Human-subject / IRB / preregistration）</label>
+    <div class="hint">如含众包、临床医生、公众实验或真实用户数据，注明 IRB 机构与编号、知情同意、报酬标准、预注册平台（如 OSF / AsPredicted）及去标识化方式；如无人类受试者可填 N/A。</div>
+    <textarea id="human_subjects_irb" placeholder="例：经 XX 大学 IRB 批准（协议号 #2025-XXX），于 OSF 预注册（osf.io/xxxxx），招募 n=1,200 名成年参与者（Prolific，报酬 $12/小时），均签署知情同意..."></textarea>
+
+    <label>缓解策略、残余风险与失败边界（Mitigation &amp; residual risk，写入 Discussion）</label>
+    <div class="hint">Nature 审稿人看重诚实与可操作性：提出或验证了哪些缓解手段？在什么条件下仍存在残余风险、双用途风险或外部效度局限？</div>
+    <textarea id="mitigation_residual_risk" placeholder="例：提示词干预可降低 41% 的隐性偏见，但在跨语言与对抗改写下仍有残余差距；实验为在线模拟场景而非真实临床部署..."></textarea>
+
+    <label>为什么适合 Nature 系而非顶会（"Why Nature, not NeurIPS/FAccT" Cover Letter pitch）</label>
+    <div class="hint">用 2–4 句话说明：为什么这项发现具有跨学科科学/社会意义，而非仅面向 ML 社区的算法刷榜或基准更新？（用于生成 Cover Letter）</div>
+    <textarea id="why_nature_cover_letter" placeholder="例：本研究不仅提出一种审计指标，而是首次在多国随机对照实验中量化了对话式 AI 对公众科学信念的持续影响，直接关乎公共卫生传播、认知科学与平台治理..."></textarea>
+  </div>
+
+  <div class="card">
+    <h2>科学定位与方法细节（推荐）<span class="tag tag-rec">推荐</span></h2>
+    <label>最相近的 1–3 篇前人研究及可核查差异（Closest prior work）</label>
+    <textarea id="closest_work"></textarea>
+
+    <label>核心洞察或机制解释（Key insight / mechanism）</label>
+    <textarea id="key_insight"></textarea>
+
+    <div class="grid2">
+      <div>
+        <label>现象、审计或范式的简称（Handle，2–4 个词）</label>
+        <input type="text" id="handle" placeholder="例：semantic entropy / covert dialect bias">
+      </div>
+      <div>
+        <label>更广泛的社会、政策或科学意义（Broader significance）</label>
+        <input type="text" id="broader_significance" placeholder="对公共政策、临床安全、平台治理或跨学科研究的意义">
+      </div>
+    </div>
+
+    <label>统计检验、样本量、亚组分析与对照设计（Stats, sample sizes &amp; controls）</label>
+    <textarea id="stats_and_controls" placeholder="例：双尾 Mann-Whitney 检验、多重检验 FDR 校正、1,000 次 bootstrap 95% CI、随机分组平衡检验、模型版本与日期锁定..."></textarea>
+
+    <label>数据与代码开源声明（Data &amp; Code availability）</label>
+    <textarea id="data_code_availability" placeholder="例：去标识化实验数据与分析脚本将在接收后公开于 OSF / GitHub（附 DOI）；受限敏感提示词将按受控访问机制提供..."></textarea>
+  </div>
+
+  <div class="card">
+    <details>
+      <summary>补充材料：完整实验表格、Methods 细节、模型版本/日期、配图想法与 refs.bib（点击展开）</summary>
+      <label>直接粘贴实验表格、Methods 细节、模型快照版本/调用日期、超参数与配图规划</label>
+      <textarea id="extra_materials" style="min-height:140px"></textarea>
+      <label>参考文献 BibTeX（refs.bib，只有这里的 key 才会被引用）</label>
+      <textarea id="refs_bib" style="min-height:120px; font-family:monospace;"></textarea>
+    </details>
+  </div>
+
+  <div class="bar">
+    <button onclick="exportJSON()">导出 JSON (v2)</button>
+    <button class="sec" onclick="document.getElementById('imp').click()">导入 JSON</button>
+    <input type="file" id="imp" accept=".json" style="display:none" onchange="importJSON(event)">
+    <button class="sec" onclick="clearAll()">清空草稿</button>
+    <span class="status" id="status">草稿已自动保存在本地浏览器</span>
+  </div>
+</div>
+<script>
+const FIELDS = [
+  "target_journal","paper_type",
+  "one_line_claim","broad_problem","concrete_gap","core_method","headline_results",
+  "affected_groups_dimensions","human_subjects_irb","mitigation_residual_risk","why_nature_cover_letter",
+  "closest_work","key_insight","handle","broader_significance","stats_and_controls","data_code_availability",
+  "extra_materials","refs_bib"
+];
+const KEY = "naturepaper_intake_v2";
+
+function collect() {
+  const obj = { schema: "naturepaper-intake/v2", sections: [] };
+  FIELDS.forEach(f => obj[f] = document.getElementById(f).value);
+  document.querySelectorAll("#sections input:checked").forEach(cb => obj.sections.push(cb.value));
+  return obj;
+}
+
+function save() {
+  localStorage.setItem(KEY, JSON.stringify(collect()));
+  document.getElementById("status").textContent = "已自动保存 · " + new Date().toLocaleTimeString();
+}
+
+function load(obj) {
+  // Backward-compatibility mapping if importing v1 JSON
+  if (!obj.mitigation_residual_risk && obj.limitations_ethics) {
+    obj.mitigation_residual_risk = obj.limitations_ethics;
+  }
+  FIELDS.forEach(f => {
+    if (obj[f] !== undefined && document.getElementById(f)) {
+      document.getElementById(f).value = obj[f];
+    }
+  });
+  if (Array.isArray(obj.sections)) {
+    document.querySelectorAll("#sections input").forEach(cb => cb.checked = obj.sections.includes(cb.value));
+  }
+}
+
+function exportJSON() {
+  const data = collect();
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "nature_paper_intake_v2.json";
+  a.click();
+}
+
+function importJSON(e) {
+  const f = e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => { load(JSON.parse(r.result)); save(); };
+  r.readAsText(f);
+}
+
+function clearAll() {
+  if (!confirm("确定清空所有已填内容？")) return;
+  localStorage.removeItem(KEY);
+  location.reload();
+}
+
+FIELDS.forEach(f => document.getElementById(f).addEventListener("input", save));
+document.querySelectorAll("#sections input").forEach(cb => cb.addEventListener("change", save));
+const saved = localStorage.getItem(KEY);
+if (saved) { try { load(JSON.parse(saved)); } catch {} }
+</script>
+</body>
+</html>

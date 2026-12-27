@@ -1,0 +1,37 @@
+% Nature-Paper-Writing-Skill: TikZ & Figure Preamble
+% Nature widths: single column = 89mm, double column = 183mm
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric}
+
+% Colorblind-safe Nature / Okabe-Ito palette
+\definecolor{natBlue}{HTML}{0072B2}      % Primary / ours accent
+\definecolor{natVermilion}{HTML}{D55E00} % Highlight / failure / alert
+\definecolor{natTeal}{HTML}{009E73}      % Verified / positive / control
+\definecolor{natAmber}{HTML}{E69F00}     % Secondary accent
+\definecolor{natPurple}{HTML}{CC79A7}    % Auxiliary
+\definecolor{natSlate}{HTML}{4A5568}     % Frozen / baseline / neutral
+\definecolor{natBg}{HTML}{F7FAFC}        % Light container fill
+
+% Placeholder and TODO helpers
+\providecommand{\TODO}[1]{\textcolor{natVermilion}{\textbf{[TODO: #1]}}}
+\newcommand{\FigPlan}[1]{\textcolor{natVermilion}{\textbf{[Figure plan: #1]}}}
+\newcommand{\panellabel}[1]{\textbf{\sffamily\footnotesize #1}}
+
+% Framed placeholder box (never fabricate empirical curves or renders)
+\newcommand{\figplaceholder}[2]{%
+  \begin{tikzpicture}
+    \draw[dashed, thick, natSlate, fill=natBg, rounded corners=2pt] (0,0) rectangle (#1,#2);
+    \node[align=center, text=natSlate, font=\sffamily\scriptsize] at ({#1/2},{#2/2}) {Figure placeholder\\(see caption)};
+  \end{tikzpicture}%
+}
+
+% Shared Nature TikZ styles (6-7 pt sans-serif at print scale)
+\tikzset{
+  natnode/.style={rectangle, rounded corners=2pt, draw=natSlate, fill=white, font=\sffamily\scriptsize, align=center, inner sep=4pt, minimum height=18pt},
+  natours/.style={natnode, draw=natBlue, thick, fill=natBlue!12, text=black},
+  natfrozen/.style={natnode, draw=natSlate, fill=natSlate!10, text=natSlate},
+  natverify/.style={natnode, draw=natTeal, thick, fill=natTeal!12, text=black},
+  nattodo/.style={natnode, dashed, draw=natVermilion, fill=natVermilion!8},
+  natflow/.style={-{Stealth[length=2.2mm,width=1.6mm]}, semithick, natSlate},
+}

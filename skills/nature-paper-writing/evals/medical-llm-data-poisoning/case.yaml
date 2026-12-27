@@ -1,0 +1,7 @@
+name: medical-llm-data-poisoning
+tier: all
+target_journal: Nature Medicine
+paper_type: R6
+motivation_type: failure
+held_out_pmcid: PMC11835729
+doi: 10.1038/s41591-024-03445-1

@@ -1,0 +1,72 @@
+pmcid,short_name,journal,paper_type,fig1_type,fig1_words,main_figs,extended_figs,tables
+PMC11269175,Model Collapse,Nature,R1,plot-results,333,1,0,0
+PMC11446866,LLM Unreliability Scaling,Nature,R1,plot-results,234,4,4,2
+PMC13216060,Accuracy Incentivizes Hallucinations,Nature,R1,plot-results,34,3,2,1
+PMC13128435,Warmth Sycophancy Trade-off,Nature,R1,plot-results,103,5,0,0
+PMC12804084,Narrow-Task Broad Misalignment,Nature,R1,concept-mechanism,24,5,6,0
+PMC13172386,Ethical Vulnerability Aligned LLMs,Nature Communications,R1,overview-schematic,140,4,0,2
+PMC13736912,Game-Theory Hallucination Mitigation,Nature Communications,R1,overview-schematic,118,4,0,3
+PMC13324469,Hyper-RAG Hallucination Mitigation,Nature Communications,R1,plot-results,85,8,0,2
+PMC13083239,Hidden Behavioral Trait Transmission LLMs,Nature,R1,overview-schematic,91,5,6,0
+PMC12511276,Adversarial Prompt Attacks Medical LLMs,Nature Communications,R1,overview-schematic,50,6,0,3
+PMC9522657,Adversarial Robustness Pathology AI,Nature Communications,R1,plot-results,155,3,0,1
+PMC10901730,Online Images Amplify Gender Bias,Nature,R2,plot-results,208,3,10,0
+PMC11774750,Social Identity Biases LLMs,Nature Computational Science,R2,plot-results,168,3,0,2
+PMC10442224,Clinical Algorithmic Fairness DRL,Nature Machine Intelligence,R2,overview-schematic,28,3,0,3
+PMC11031395,Generative Fairness Distribution Shifts,Nature Medicine,R2,overview-schematic,125,5,6,1
+PMC11045447,Dataset Bias Economic Decision ML,Nature Human Behaviour,R2,overview-schematic,327,4,8,2
+PMC12864755,Intersectional Biases LLM Narratives,Nature Communications,R2,plot-results,135,3,0,5
+PMC13294348,Speciesist Bias in LLMs,Nature Communications,R2,plot-results,59,5,0,1
+PMC11894161,Equitable ML Ancestral Bias,Nature Communications,R2,plot-results,272,5,0,1
+PMC12824401,Sociotechnical Fairness Simulation,Nature Communications,R2,overview-schematic,147,8,0,2
+PMC11358468,Race Recognition Chest X-Ray Bias,Nature Communications,R2,overview-schematic,127,4,0,0
+PMC11150422,Implicit Fairness Sexism Ageism AI,Nature Communications,R2,concept-mechanism,155,5,0,2
+PMC10912763,Quasi-Pareto Fairness Prediction,Nature Communications,R2,plot-results,40,7,0,0
+PMC11464531,Attribute-Neutral Fairness Medical AI,Nature Communications,R2,overview-schematic,116,8,0,0
+PMC13061628,Political Effects X Feed Algorithm,Nature,R3,plot-results,206,4,7,0
+PMC11485227,Misinformation Asymmetric Sanctions,Nature,R3,plot-results,286,3,4,1
+PMC10396953,Like-Minded Sources Facebook,Nature,R3,concept-mechanism,82,3,5,0
+PMC12215518,LLM Policy Persuasion,Nature Communications,R3,plot-results,70,2,0,0
+PMC13740318,Polarization in LLM Agent Networks,Nature Communications,R3,overview-schematic,163,4,0,0
+PMC13597526,Opinion Dynamics Bias in LLMs,Nature Communications,R3,plot-results,101,9,0,1
+PMC12800167,AI Misinformation Detection Limits,Nature Communications,R3,overview-schematic,28,8,0,2
+PMC13144318,Community Fact-Checking on X,Nature Communications,R3,overview-schematic,200,5,0,0
+PMC11362279,AI Conspiracy Theory Beliefs,Nature Communications,R3,multi-panel-mixed,53,2,0,8
+PMC11343704,Misinformation Interventions Scepticism,Nature Human Behaviour,R3,multi-panel-mixed,102,3,0,1
+PMC9584817,Combining Misinformation Interventions,Nature Human Behaviour,R3,overview-schematic,108,4,0,0
+PMC10289895,Political Polarization Twitter Influencers,Nature Human Behaviour,R3,concept-mechanism,103,6,0,0
+PMC12488497,AI Delegation Dishonest Behaviour,Nature,R4,showcase-example,42,6,3,1
+PMC11860214,Human-AI Feedback Loops,Nature Human Behaviour,R4,plot-results,459,3,0,1
+PMC11272575,Theory of Mind LLMs,Nature Human Behaviour,R4,plot-results,213,2,0,1
+PMC12283376,Repeated Games with LLMs,Nature Human Behaviour,R4,plot-results,74,7,0,1
+PMC11659163,Behavioural Chatbot Vaccination RCT,Nature Human Behaviour,R4,multi-panel-mixed,51,4,0,1
+PMC12185338,Human-DNN Representational Alignment,Nature Machine Intelligence,R4,overview-schematic,202,6,0,0
+PMC12719228,LLM Psychometric Personality Framework,Nature Machine Intelligence,R4,concept-mechanism,54,5,4,1
+PMC10766525,LLM Reasoning Biases,Nature Computational Science,R4,plot-results,80,2,1,0
+PMC13021501,SciSciGPT Human-AI Collaboration,Nature Computational Science,R4,overview-schematic,84,6,1,0
+PMC13635098,Perceived Humanness Empathy LLM Advice,Nature Communications,R4,plot-results,147,5,0,2
+PMC10789736,Explainable AI Trust Melanoma,Nature Communications,R4,overview-schematic,145,5,0,2
+PMC11889172,Economics AI-Human Task Sharing,Nature Communications,R4,plot-results,94,2,0,2
+PMC13442007,Disparate Privacy Risks Medical AI,Nature,R5,overview-schematic,99,3,5,0
+PMC12221964,Computer Vision Powers Surveillance,Nature,R5,showcase-example,232,3,1,1
+PMC9584820,Democratic AI Mechanism Design,Nature Human Behaviour,R5,overview-schematic,232,4,0,0
+PMC9499857,Digital Mask Patient Privacy,Nature Medicine,R5,showcase-example,78,6,0,0
+PMC13036083,Auditing Unauthorized Training Data,Nature Communications,R5,plot-results,293,6,0,0
+PMC13848862,Federated Unlearning Regulation AI,Nature Communications,R5,overview-schematic,234,5,0,5
+PMC13346932,Unfairness Forgetfulness Medical AI,Nature Communications,R5,plot-results,160,4,0,5
+PMC11799213,Equitable Privacy-Preserving Federated AI,Nature Communications,R5,overview-schematic,297,10,0,0
+PMC10160114,Privacy Risks Whole-Slide Pathology,Nature Communications,R5,showcase-example,94,10,0,0
+PMC12920132,Public Medical LLM Reliability RCT,Nature Medicine,R6,overview-schematic,146,4,1,0
+PMC13668686,Mental Health Chatbot Audit,Nature Medicine,R6,overview-schematic,197,6,9,0
+PMC11405275,Clinical LLM Limitations,Nature Medicine,R6,overview-schematic,100,6,8,1
+PMC10957478,Heterogeneity AI Assistance Radiologists,Nature Medicine,R6,plot-results,331,5,5,0
+PMC13812459,Accuracy-Safety Trade-off Reasoning LLMs,Nature Communications,R6,overview-schematic,181,6,0,1
+PMC11733150,LLMs Lack Medical Metacognition,Nature Communications,R6,plot-results,48,4,0,5
+PMC11461960,Emergency Dept LLM Clinical Recs,Nature Communications,R6,concept-mechanism,49,2,0,3
+PMC13658231,ASR LLM Language Impairments Audit,Nature Communications,R6,overview-schematic,104,4,0,4
+PMC12675298,Fair Human-Centric Image Dataset,Nature,R7,multi-panel-mixed,70,5,8,4
+PMC11645264,Health Equity Harms LLM Toolbox,Nature Medicine,R7,overview-schematic,68,4,2,2
+PMC12353792,DeepSeek Clinical Benchmark,Nature Medicine,R7,plot-results,306,2,2,0
+PMC13486753,Global Health Aid Disparities ML,Nature Communications,R7,overview-schematic,213,9,0,0
+PMC12219125,Shortcut Hull Data Bias Evaluation,Nature Communications,R7,plot-results,211,8,0,2
+PMC10917796,ChatGPT Llama2 Clinical Support Audit,Nature Communications,R7,plot-results,111,3,0,2

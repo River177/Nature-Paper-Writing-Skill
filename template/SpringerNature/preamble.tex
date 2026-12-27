@@ -1,0 +1,30 @@
+% Springer Nature / Nature Portfolio manuscript preamble
+\usepackage[margin=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage[super,sort&compress,comma]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{lineno}
+\usepackage{xcolor}
+\usepackage{caption}
+
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\renewcommand{\figurename}{Fig.}
+
+% Helper macros
+\providecommand{\TODO}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\newcommand{\extendeddata}{%
+  \setcounter{figure}{0}%
+  \setcounter{table}{0}%
+  \renewcommand{\figurename}{Extended Data Fig.}%
+  \renewcommand{\tablename}{Extended Data Table}%
+}
+
+% Uncomment when including TikZ schematics or figure placeholders:
+% \input{figures_preamble}

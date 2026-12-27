@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble}
+
+\title{Concise Declarative Title Without Colons for Nature Main}
+
+\author{
+  First Author\textsuperscript{1,*},
+  Second Author\textsuperscript{1,2},
+  Senior Author\textsuperscript{1,*}\\[6pt]
+  \small\textsuperscript{1}Department, Institution, City, Country.\\
+  \small\textsuperscript{2}Department, Institution, City, Country.\\
+  \small\textsuperscript{*}e-mail: \texttt{corresponding@institution.edu}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{sec/0_abstract}
+\input{sec/1_intro}
+\input{sec/2_results}
+\input{sec/3_discussion}
+\input{sec/4_methods}
+\input{sec/5_declarations}
+
+\bibliographystyle{unsrt}
+\bibliography{main}
+
+\clearpage
+\input{sec/X_extended_data}
+
+\end{document}

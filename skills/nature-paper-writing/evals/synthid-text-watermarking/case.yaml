@@ -1,0 +1,7 @@
+name: synthid-text-watermarking
+tier: all
+target_journal: Nature
+paper_type: R5
+motivation_type: capability-gap
+held_out_pmcid: PMC11499265
+doi: 10.1038/s41586-024-08025-4

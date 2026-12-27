@@ -1,0 +1,7 @@
+name: age-gender-distortion-llms
+tier: all
+target_journal: Nature
+paper_type: R2
+motivation_type: audit
+held_out_pmcid: PMC12571887
+doi: 10.1038/s41586-025-09581-z

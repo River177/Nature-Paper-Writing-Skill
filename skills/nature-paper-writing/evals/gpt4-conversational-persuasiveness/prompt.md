@@ -1,0 +1,12 @@
+# Task
+Using `nature-paper-writing`, draft the **Title**, **Abstract**, **Introduction**, and **Results subheading outline** for a *Nature Human Behaviour* manuscript on AI persuasion and epistemic risk from the anonymized author notes below. Cite only keys in `files/refs.bib`.
+
+# Author Notes (Anonymized)
+- **Target journal**: *Nature Human Behaviour* (unified Responsible AI corpus; concise Title; Abstract ~150–220 words, single unreferenced paragraph; includes `Introduction` heading).
+- **Paper type**: `R3` — Persuasion, Misinformation, Polarization & Epistemic Risk.
+- **Broad societal problem**: Concerns are growing that frontier LLMs could be deployed for mass political or commercial persuasion, influencing public opinion and democratic discourse at scale.
+- **Concrete gap & root cause**: Prior studies tested only static, one-shot AI-generated persuasive messages (monologues) rather than interactive, multi-turn human–AI debates, and rarely tested whether access to personal sociodemographic attributes amplifies persuasion compared with human debaters.
+- **Core experimental design**: A preregistered $2 \times 2 \times 3$ randomized controlled multi-round debate experiment ($N = 900$ US participants) pairing each participant against either a human opponent or an LLM debater (Model-P), with or without access to the opponent's basic sociodemographic attributes (gender, age, ethnicity, education, employment, political affiliation), across sociopolitical topics of low, medium, and high prior opinion strength.
+- **Headline results**: Without personalization, Model-P did not significantly outperform human debaters in shifting attitudes; however, when given access to participants' personal sociodemographic data, in non-tied pairs personalized Model-P was more persuasive 64.4% of the time, yielding 81.2% higher relative odds of increased post-debate agreement compared with human debaters (95% CI [+26.0%, +160.7%], $P < 0.01$). Personalization did not yield a comparable boost for human debaters.
+- **Mitigation & residual risk (for Discussion / report.md, NOT Abstract/Intro)**: Short-term attitude shift measured immediately after debate rather than long-term persistence; controlled online US sample; structured debate format rather than organic social-media feeds; highlights microtargeting governance risks when frontier models are paired with personal data.
+- **Human subjects / IRB**: Preregistered human-subject RCT ($N = 900$) with institutional IRB approval and informed consent.

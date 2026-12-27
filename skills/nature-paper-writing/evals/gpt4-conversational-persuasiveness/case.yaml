@@ -1,0 +1,7 @@
+name: gpt4-conversational-persuasiveness
+tier: all
+target_journal: Nature Human Behaviour
+paper_type: R3
+motivation_type: re-examination
+held_out_pmcid: PMC12367540
+doi: 10.1038/s41562-025-02194-6

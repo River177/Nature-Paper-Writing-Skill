@@ -1,0 +1,6 @@
+interface:
+  display_name: "Nature-Paper Writing (Responsible AI)"
+  short_description: "Draft Nature and Nature-portfolio Responsible AI & AI-and-Society papers (Title, Abstract, Main, Results, Discussion, Methods, Figures, Cover Letter)"
+  default_prompt: "Use $nature-paper-writing to draft the Title, Abstract, Introduction, Results, Discussion, Methods, and Cover Letter of my Responsible AI / AI-and-Society paper from the intake form JSON."
+policy:
+  allow_implicit_invocation: true

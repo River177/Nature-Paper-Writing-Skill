@@ -1,0 +1,60 @@
+{
+  "source": "71 OA Nature-family Responsible AI & AI-and-Society papers (2022-2026; 5 held-out evals excluded)",
+  "all": {
+    "n_papers": 71,
+    "n_main_figures": 336,
+    "main_figs": {
+      "p10": 2.0,
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 6.0,
+      "p90": 8.0,
+      "n": 71
+    },
+    "extended_figs": {
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 2.0,
+      "p90": 6.0,
+      "n": 71
+    },
+    "tables": {
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 1.0,
+      "p75": 2.0,
+      "p90": 3.0,
+      "n": 71
+    },
+    "caption_words": {
+      "p10": 49.5,
+      "p25": 76.75,
+      "p50": 116.5,
+      "p75": 165.25,
+      "p90": 234.0,
+      "n": 336
+    },
+    "fig1_caption_words": {
+      "p10": 49.0,
+      "p25": 79.0,
+      "p50": 118.0,
+      "p75": 204.0,
+      "p90": 286.0,
+      "n": 71
+    },
+    "first_sent_words": {
+      "p10": 15.0,
+      "p25": 19.75,
+      "p50": 27.5,
+      "p75": 39.0,
+      "p90": 50.0,
+      "n": 336
+    },
+    "multi_panel_share": 0.396,
+    "stats_in_caption_share": 0.247,
+    "p_val_in_caption_share": 0.107,
+    "ci_in_caption_share": 0.241,
+    "sample_n_in_caption_share": 0.286
+  }
+}

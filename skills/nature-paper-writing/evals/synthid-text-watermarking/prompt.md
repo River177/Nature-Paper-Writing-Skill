@@ -1,0 +1,12 @@
+# Task
+Using `nature-paper-writing`, draft the **Title**, **Abstract**, **Opening Main (Introduction)**, and **Results subheading outline** for a *Nature* manuscript on production-scale LLM text watermarking for AI provenance and governance from the anonymized author notes below. Cite only keys in `files/refs.bib`.
+
+# Author Notes (Anonymized)
+- **Target journal**: *Nature* (unified Responsible AI corpus; concise Title ≤ 75 chars, no colon; Abstract ~150–220 words, single unreferenced paragraph with `Here we …` pivot).
+- **Paper type**: `R5` — AI Governance, Privacy, Alignment & Policy Evaluation.
+- **Broad societal problem**: As generative LLMs produce fluent text at massive scale across news, education, and online platforms, distinguishing machine-generated from human-written text is increasingly critical for provenance, misinformation governance, and preventing recursive training on synthetic web data.
+- **Concrete gap & root cause**: Post-hoc AI-text detectors suffer from high false-positive rates and brittle generalization, whereas existing generative watermarking schemes either degrade output quality, require modifying model training, incur prohibitive serving latency, or cannot scale cleanly with speculative sampling used in production LLM deployments.
+- **Core method (Method-WM)**: A sampling-only generative text watermarking scheme based on tournament sampling that requires no modification to model weights or training, supports LLM-free detection, and integrates directly with speculative sampling to introduce minimal serving latency while preserving the output distribution.
+- **Headline results**: Evaluated across standard NLP benchmarks, human side-by-side quality ratings, and a live production experiment spanning ~20 million responses on a deployed commercial LLM service (Service-G), Method-WM preserves text quality and user preference while achieving substantially higher detectability than prior generative watermarking methods across text lengths.
+- **Mitigation & residual risk (for Discussion / report.md, NOT Abstract/Intro)**: Watermarking is not a standalone silver bullet against determined adversaries: heavy paraphrasing, translation, or short/low-entropy factual prompts weaken watermark signal; watermarking should be deployed as one layer within a broader provenance and governance ecosystem.
+- **Human subjects / IRB**: Human side-by-side quality evaluation and live production A/B evaluation conducted under institutional governance and privacy safeguards.

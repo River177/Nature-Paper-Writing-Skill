@@ -1,0 +1,13 @@
+% Nature-style left-to-right LLM mechanism schematic (TikZ)
+\begin{tikzpicture}[node distance=8mm]
+  \node[natnode] (in) {Scientific / Clinical\\Input $x$};
+  \node[natfrozen, right=of in] (llm) {Pretrained LLM\\(frozen / base)};
+  \node[natours, right=of llm] (ours) {Core Mechanism\\(our contribution)};
+  \node[natverify, right=of ours] (eval) {Verifier / Human\\Control};
+  \node[natnode, right=of eval] (out) {Verified Output\\\& Uncertainty};
+
+  \draw[natflow] (in) -- (llm);
+  \draw[natflow] (llm) -- (ours);
+  \draw[natflow] (ours) -- (eval);
+  \draw[natflow] (eval) -- (out);
+\end{tikzpicture}

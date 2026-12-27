@@ -1,0 +1,5 @@
+# Attribution and Licensing Notice
+
+- **Architecture & engineering conventions**: Modeled after [Best-Paper-Writing-Skill](https://github.com/gulucaptain/Best-Paper-Writing-Skill) (CC BY 4.0), adopting its corpus-driven workflow, dual-mode intake, claim calibration, exemplar-guided drafting, zero-dependency Python checkers, and held-out evaluation design, rebuilt for *Nature* and *Nature* portfolio Responsible AI & AI-and-Society research (v2.0).
+- **Original content** (skill instructions, Responsible AI R1–R7 routing, Cover Letter & Reporting Checklist guides, scripts, intake form, figure toolkit, templates): licensed under CC BY 4.0.
+- **Exemplar excerpts** (`references/exemplars/`): short verbatim quotes and single paragraphs extracted from Open Access *Nature* and *Nature* portfolio Responsible AI & AI-and-Society articles (2022–2026) via the Europe PMC Open Access subset for educational analysis of rhetorical structure, with full source attribution. Copyright remains with the original authors/publishers; never copy exemplar prose into new manuscripts. No full-text XML or PDF files are distributed in this repository.
